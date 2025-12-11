@@ -1,0 +1,135 @@
+.wrapper{
+    width: 1440px;
+    margin: 0 auto;
+    background-color: rgb(71, 69, 69, 0.904);
+    color: rgb(253, 253, 253);
+}
+.container{
+    width: 1143px;
+    margin: 0 auto;
+}
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+
+button {
+    width: 165px;
+    height: 49px;
+    background-color: #f6762c;
+    color: rgba(26, 11, 11, 0.014);
+    border-radius: 5px;
+    border: none;
+}
+.header li:hover {
+    color: #f6762c;
+}
+button:hover {
+    background-color: #d69067;
+    box-shadow: 0 4px 8px #f6762c;
+}
+
+.banner{
+    width: 1440px;
+    height: 700px;
+    position: relative;
+}
+.banner img {
+    width: 1440px;
+    height: 700px;
+}
+.text{
+   position: absolute;
+    top: 130px;
+    left: 170px;
+}
+.text h1{
+font-size: 57px;
+font-weight: 500;
+}
+.text p {
+font-size: 18px;
+font-weight: 400;
+}
+.pain {
+display: flex;
+justify-content: center;
+gap: 20px;
+margin-top: 100px;
+}
+.del {
+width: 262px;
+height: 323px;
+background-color: rgb(51, 49, 49);
+border-radius: 10px;
+text-align: center;
+}
+.del img {
+    width: 262px;
+    height: 175px;
+}
+.king {
+    width: 1440px;
+    height: 543px;
+    background-color: #312f30;
+    display: flex;align-items: center;
+    justify-content: center;
+    color: white;
+    margin-top: 100px;
+}
+.king img {
+    width: 549px;
+    height: 499px;
+}
+.king-text  h2 {
+    font-size: 44px;
+    font-weight: 500;
+}
+.king-text p {
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.pizza {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 10px;
+}
+.hut {
+width: 555px;
+height: 300px;
+position: relative;
+}
+.hut img {
+    width: 555px;
+    height: 300px;
+}
+.hut-text {
+    position: absolute;
+    top: 50px;
+    right: 50px;
+}
+.hut-text2 {
+    position: absolute;
+    top: 50px;
+    left: 50px
+}
+.photo {
+width: 160px;
+height: 170px;
+top: 0;
+}
+.photo img {
+    width: 1436px;
+    height: 170px;
+}
+.rt img {
+    width: 1436px;
+    height: 200px;
+}
